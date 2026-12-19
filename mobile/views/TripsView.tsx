@@ -48,7 +48,7 @@ export function TripsView({ onSelectDestination }: Props) {
                 <View style={{ flex: 1 }}>
                   <Text style={S.tripName}>{t.origin_name} ➔ {t.destination_name}</Text>
                   <Text style={S.tripSub}>
-                    {t.distance_meters ? `${(t.distance_meters / 1000).toFixed(1)} km` : 'Ruta guardada'} · {new Date(t.created_at || Date.now()).toLocaleDateString('es-DO')}
+                    {t.distance_meters ? `${(t.distance_meters / 1000).toFixed(1)} km` : 'Ruta guardada'} · {new Date(t.created_at || t.started_at || Date.now()).toLocaleDateString('es-DO')}
                   </Text>
                 </View>
                 <Text style={S.repeatBtn}>Repetir ➔</Text>

@@ -56,3 +56,13 @@ web-build/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Builds web y BD de desarrollo local
+dist-web/
+backend/dev_navigation.db
+
+# Seguridad — nunca subir claves privadas
+*.key
+*.pem
+id_rsa*
+id_ed25519*

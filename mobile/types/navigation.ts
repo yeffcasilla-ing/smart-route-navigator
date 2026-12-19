@@ -70,6 +70,7 @@ export interface Trip {
   distance_meters: number;
   duration_seconds: number;
   started_at: string;
+  created_at?: string;
   completed_at: string | null;
   session_id: string | null;
   has_route: boolean;
